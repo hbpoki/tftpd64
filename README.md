@@ -1,5 +1,8 @@
 # Tftpd64
 
+Download latest version from Releases:       
+https://github.com/tftph/TFTPD64/releases/tag/v4.74
+
 ## Introduction
 
 Tftpd64 is a compact, open-source multi-server utility for Windows that bundles a TFTP server, DHCP server and DHCP proxy, DNS server, SNTP server, and Syslog server together with matching client tools. Written for IPv4 and IPv6, it runs from a single executable with no installation, which makes it a practical choice for lab work, network deployment, and embedded device provisioning. Administrators use the built-in TFTP service to push firmware images, configuration files, and boot loaders to routers, switches, IP phones, thin clients, and single-board computers, while the DHCP component hands out addresses and PXE options for unattended network boot.
